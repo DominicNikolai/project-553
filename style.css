@@ -49,8 +49,7 @@ body::before {
   left: -50%;
   width: 200%;
   height: 200%;
-  background: transparent
-    url('assets/noise-transparent.png') repeat 0 0;
+  background: transparent url('assets/noise-transparent.png') repeat 0 0;
   background-size: 300px 300px;
   animation: noise-animation 0.3s steps(5) infinite;
   opacity: 0.9;
@@ -167,7 +166,6 @@ body::before {
   mix-blend-mode: exclusion;
 }
 
-/* List view hover animation with exclusion blend mode */
 .project-item::before {
   content: '';
   position: absolute;
@@ -189,7 +187,6 @@ body::before {
   transition-duration: 0.8s;
 }
 
-/* Responsive Styles */
 @media (max-width: 768px) {
   .project-title,
   .project-year {
